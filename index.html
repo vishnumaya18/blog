@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="text-center text-light">Latest Posts</h1>
+<div class="row mt-4">
+    {% for post in posts %}
+    <div class="col-md-6 mb-3">
+        <div class="card shadow-lg post-card">
+            {% if post[3] %}
+            <img src="{{ url_for('static', filename='uploads/' ~ post[3]) }}" class="card-img-top" alt="Post Image">
+            {% endif %}
+            <div class="card-body">
+                <h4 class="card-title">{{ post[1] }}</h4>
+                <p class="card-text">{{ post[2] }}</p>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

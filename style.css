@@ -1,0 +1,30 @@
+body {
+    background-color: #3e2c23;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.bg-brown {
+    background-color: #5c4033 !important;
+}
+
+.navbar a {
+    margin-left: 10px;
+}
+
+.post-card {
+    background-color: #4b3621;
+    border-radius: 15px;
+    color: #fff;
+    border: none;
+}
+
+.post-card:hover {
+    background-color: #5a3d28;
+    transition: 0.3s;
+}
+
+.card-img-top {
+    border-radius: 15px 15px 0 0;
+    height: 200px;
+    object-fit: cover;
+}
